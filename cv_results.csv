@@ -1,0 +1,11 @@
+model,params,mean_test_score,std_test_score,rank_test_score
+LogisticRegression,{'clf__C': 1},0.9676136363636363,0.013154360116807063,8
+LogisticRegression,{'clf__C': 10},0.9755681818181818,0.01041494476126327,6
+LogisticRegression,{'clf__C': 100},0.9795454545454547,0.007913856975672807,5
+RandomForestClassifier,"{'clf__max_depth': None, 'clf__n_estimators': 100}",0.99375,0.005794340356355454,1
+RandomForestClassifier,"{'clf__max_depth': None, 'clf__n_estimators': 300}",0.99375,0.005794340356355454,1
+RandomForestClassifier,"{'clf__max_depth': 10, 'clf__n_estimators': 100}",0.9926136363636363,0.0068653670304514676,4
+RandomForestClassifier,"{'clf__max_depth': 10, 'clf__n_estimators': 300}",0.99375,0.0048876848108196655,1
+KNeighborsClassifier,{'clf__n_neighbors': 3},0.9727272727272727,0.0068653670304514676,7
+KNeighborsClassifier,{'clf__n_neighbors': 5},0.9670454545454545,0.008911583603044414,9
+KNeighborsClassifier,{'clf__n_neighbors': 7},0.9642045454545455,0.007537783614444096,10
